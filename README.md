@@ -1,61 +1,19 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:5865F2,100:EB459E&text=LuLu&fontColor=ffffff&fontSize=78&fontAlignY=36&desc=Discord%20bots%20and%20Discord%20security&descSize=20&descAlignY=58&animation=fadeIn" alt="LuLu, Discord bots and Discord security" />
-
-<a href="https://discbot.ai"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=5865F2&center=true&vCenter=true&width=640&height=45&lines=Type+a+sentence.+Get+a+Discord+bot.;Keeping+Discord+servers+safe+from+scams.;Founder+of+DiscBot+and+DiscLabs." alt="Type a sentence. Get a Discord bot." /></a>
-
-<br />
-
-<a href="https://discbot.ai"><img src="https://img.shields.io/badge/DiscBot-discbot.ai-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="DiscBot" /></a>
-<a href="https://disclabs.xyz"><img src="https://img.shields.io/badge/DiscLabs-disclabs.xyz-EB459E?style=for-the-badge&logo=letsencrypt&logoColor=white" alt="DiscLabs" /></a>
-
-</div>
-
-### Hey, I'm LuLu 👋
-
-I build things for Discord communities. Two of them take most of my time.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🤖 [DiscBot](https://discbot.ai)
-
-**Create a Discord bot without code.**
-
-Describe the bot you want in plain words. An AI writes the code, you test slash commands, embeds and buttons in a built-in simulator, then you publish it.
-
-- Free plan, no credit card
-- Hosting included
-- French and English
-
-</td>
-<td width="50%" valign="top">
-
-#### 🛡️ [DiscLabs](https://disclabs.xyz)
-
-**Discord security and community operations.**
-
-Security, moderation, community management and custom bots for high-stakes Discord servers, with DiscLabs Guard for verification.
-
-- 30M+ community members
-- 500+ Discord servers
-- 2.5M+ scams handled
-- Worked with teams like Ethereum Foundation, Ledger and Monad
-
-</td>
-</tr>
-</table>
-
-### Stack
-
-<p>
-<img src="https://skillicons.dev/icons?i=ts,js,nodejs,html,bash,discord,git,github" alt="TypeScript, JavaScript, Node.js, HTML, Bash, Discord, Git, GitHub" />
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="The name LuLu standing in cartoon flames under a violet night sky">
 </p>
 
-### Find me
+<p align="center">
+  I build <a href="https://discbot.ai"><b>DiscBot</b></a>, where you type a sentence and get a Discord bot,<br>
+  and I run <a href="https://disclabs.xyz"><b>DiscLabs</b></a>, which keeps Discord servers safe from scams.
+</p>
 
-<a href="https://discbot.ai"><img src="https://img.shields.io/badge/discbot.ai-5865F2?style=flat-square&logo=discord&logoColor=white" alt="discbot.ai" /></a>
-<a href="https://disclabs.xyz"><img src="https://img.shields.io/badge/disclabs.xyz-EB459E?style=flat-square&logo=letsencrypt&logoColor=white" alt="disclabs.xyz" /></a>
+<p align="center">
+  <a href="https://discbot.ai"><img src="assets/discbot.svg" width="420" alt="DiscBot demo: someone types 'Make a fishing game with points', the code gets written, and the new bot answers 'Golden trout! +50 points'"></a>
+  <a href="https://disclabs.xyz"><img src="assets/disclabs.svg" width="420" alt="DiscLabs demo: a fake mint link posted in a chat burns away and the DiscLabs shield says 'Fake mint link, handled'"></a>
+</p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:5865F2,100:EB459E&section=footer" alt="" />
+**DiscBot:** describe the bot you want in plain words and the AI writes the code. You test slash commands, embeds and buttons in a built-in simulator, then publish it. The free plan needs no credit card, hosting is included, and it works in French and English.
+
+**DiscLabs:** security, moderation, community management and custom bots for high-stakes Discord servers, with DiscLabs Guard for verification. 30M+ community members, 500+ servers and 2.5M+ scams handled. Worked with teams like Ethereum Foundation, Ledger and Monad.
+
+<p align="center">Find me on <a href="https://x.com/LuLuDiscord">X</a></p>
