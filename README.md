@@ -47,12 +47,6 @@ Security, moderation, community management and custom bots for high-stakes Disco
 </tr>
 </table>
 
-### Open source
-
-| Repo | What it does |
-| --- | --- |
-| [discord-crossposter](https://github.com/LuLuDiscord/discord-crossposter) | Cross-posts messages in Discord text channels automatically. TypeScript, MIT. |
-
 ### Stack
 
 <p>
