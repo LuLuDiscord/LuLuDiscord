@@ -39,8 +39,9 @@ Describe the bot you want in plain words. An AI writes the code, you test slash 
 Security, moderation, community management and custom bots for high-stakes Discord servers, with DiscLabs Guard for verification.
 
 - 30M+ community members
+- 500+ Discord servers
 - 2.5M+ scams handled
-- Trusted by teams like Ethereum Foundation, Ledger and Monad
+- Worked with teams like Ethereum Foundation, Ledger and Monad
 
 </td>
 </tr>
